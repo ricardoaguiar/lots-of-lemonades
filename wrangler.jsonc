@@ -1,25 +1,26 @@
 {
-	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "lots-of-lemonades",
-	"main": "./src/worker.ts",
-	"compatibility_date": "2026-03-29",
-	"compatibility_flags": [
-		"nodejs_compat"
-	],
-	"d1_databases": [
-		{
-			"binding": "DB",
-				"database_name": "lots-of-lemon-db","database_id": "287b7f0f-39b5-48c6-bea9-62b2f771ac67"
-
-		}
-	],
-	"r2_buckets": [
-		{
-			"binding": "MEDIA",
-			"bucket_name": "lots-of-lemonades-bucket","preview_bucket_name": "lots-of-lemonades-bucket"
-		}
-	],
-	"observability": {
-		"enabled": true
-	}
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lots-of-lemonades",
+  "main": "./src/worker.ts",
+  "compatibility_date": "2026-03-29",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "lots-of-lemon-db",
+      "database_id": "287b7f0f-39b5-48c6-bea9-62b2f771ac67"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "lots-of-lemonades-bucket",
+      "preview_bucket_name": "lots-of-lemonades-bucket"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
 }

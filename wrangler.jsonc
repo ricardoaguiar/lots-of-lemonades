@@ -9,22 +9,17 @@
 	"d1_databases": [
 		{
 			"binding": "DB",
-			"database_name": "lots-of-lemon-db","database_id": "287b7f0f-39b5-48c6-bea9-62b2f771ac67",
-			// Run `wrangler d1 create my-emdash-site` and paste the ID here
-		},
+				"database_name": "lots-of-lemon-db","database_id": "287b7f0f-39b5-48c6-bea9-62b2f771ac67"
+
+		}
 	],
 	"r2_buckets": [
 		{
 			"binding": "MEDIA",
-			"bucket_name": "lots-of-lemonades-bucket","preview_bucket_name": "lots-of-lemonades-bucket",
-		},
+			"bucket_name": "lots-of-lemonades-bucket","preview_bucket_name": "lots-of-lemonades-bucket"
+		}
 	],
 	"observability": {
-		"enabled": true,
-	},
-	"worker_loaders": [
-		{
-			"binding": "LOADER",
-		},
-	],
+		"enabled": true
+	}
 }
